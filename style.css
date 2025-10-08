@@ -1,0 +1,41 @@
+
+body{
+    background-color: rgba(0, 0, 139, 0.749);
+    padding: 2em 21em;
+    
+}
+
+.max{
+    background-color:white;
+    display: flex;
+    padding: 2em ;
+    gap: 2em;
+    border-radius: 2em;
+    
+}
+
+
+.jay{
+    font-size: 40px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.last{
+    background-color: white;
+    border-radius: 5px;
+    margin-bottom: 1.5pc;
+    padding: 8px 4.5pc;
+    cursor: pointer;
+}
+
+#last{
+    background-color: rgba(0, 0, 139, 0.805);
+    border-radius: 5px;
+    padding: 0.9pc 50px ;
+    margin: 0.0pc 0pc;
+    cursor: pointer;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
